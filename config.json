@@ -6,12 +6,12 @@
     "updated": "2026-10-01"
   },
   "mod": {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "minecraft": "26.3",
     "changelog": [],
     "files": {
-      "fabric":   { "url": "https://github.com/Jaikop/hinex-features/releases/download/1.0.14/HinexFeatures-fabric-1.0.14.jar", "sha256": "b9e993314ecab8ee0acc6eee05c318f3f725b4679a4623843648f92317ec8336" },
-      "neoforge": { "url": "https://github.com/Jaikop/hinex-features/releases/download/1.0.14/HinexFeatures-neoforge-1.0.14.jar", "sha256": "7f2f35a59b1b3cadff14194dfc35a1d992b9b396c2d5d1990c18ef2cbd6f4641" },
+      "fabric":   { "url": "https://github.com/Jaikop/hinex-features/releases/download/1.0.15/HinexFeatures-fabric-1.0.15.jar", "sha256": "f455fedb8a38407f5975b7f4d7e7ab3b955e12bfb33bab61643cb29ca7f1882f" },
+      "neoforge": { "url": "https://github.com/Jaikop/hinex-features/releases/download/1.0.15/HinexFeatures-neoforge-1.0.15.jar", "sha256": "468a5468b7e5f52ba6347cafbd2cb8732b31b5ac93ae6b7af0759841e4737ab6" },
       "forge":    { "url": "https://github.com/Jaikop/hinex-features/releases/download/1.0.9/HinexFeatures-forge-1.0.9.jar", "sha256": "cb696642fd6f6bb2113a9438a2f313512a99ef58f5cbab5dae00fde35c8fba7c" }
     }
   },
@@ -32,7 +32,7 @@
       "mirrors": [
         "https://cdn.jsdelivr.net/gh/Jaikop/hinex-features@main/packs/hinex.zip"
       ],
-      "sha1": "6eb9ee1589fd24f5cff0be74372671dfe94e3739"
+      "sha1": "f30a014221e2798644f651894984752452f653c9"
     }
   ],
 
